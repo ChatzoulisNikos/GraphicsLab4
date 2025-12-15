@@ -1,0 +1,38 @@
+# This .gitignore file should be placed at the root of your Unity project
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# User-specific files
+*.user
+*.userprefs
+*.sln
+*.suo
+*.tmp
+*.pidb
+*.booproj
+*.svd
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity crash reports
+sysinfo.txt
+
+# Addressables
+[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+
+# Visual Studio cache
+.vs/
